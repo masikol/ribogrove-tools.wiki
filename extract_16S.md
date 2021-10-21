@@ -10,7 +10,7 @@ If the GenBank file of a genomic sequence does not include the statement that it
 
 1. `-i / --assm-acc-file` -- a TSV file of 4 columns: (`ass_id`, `gi_number`, `acc`, `title`). This file is the output of the script `merge_assID2acc_and_remove_WGS.py`.
 
-2. `-g/--gbk-dir` -- a directory where downloaded `.gbk.gz` files are located (see script `download_genomes.py`).
+2. `-g/--gbk-dir` -- the directory where the downloaded `.gbk.gz` files are located (see script `download_genomes.py`).
 
 ### Output files:
 

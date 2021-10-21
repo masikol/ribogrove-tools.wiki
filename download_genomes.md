@@ -29,5 +29,5 @@ python3 download_genomes.py \
 python3 download_genomes.py \
   -i demo_bacteria_refseq_accs_merged.tsv \
   -o genomes-data/gbk \
-  -l logs/demo_bacteria_seqtech_log.log
+  -l logs/demo_bacteria_download_genomes.log
 ```
