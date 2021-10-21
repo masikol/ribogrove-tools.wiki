@@ -30,7 +30,7 @@ The script removes gene sequences, which contain large repeats. The script requi
 ## Usage
 
 ```bash
-python3 find_repeats.py \
+python3 drop_repeats.py \
   -f <INPUT_FASTA_FILE> \
   -i <OUTPUT_TSV_FILE> \
   -r <REPEATS_TSV_FILE> \
@@ -44,7 +44,7 @@ python3 find_repeats.py \
 ### An example with the files from the demo
 
 ```bash
-python3 find_repeats.py \
+python3 drop_repeats.py \
   -f gene_seqs/demo_bacteria_non_aberrant_gene_seqs.fasta \
   -i demo_bacteria_refseq_accs_merged.tsv \
   -r demo_bacteria_repeats.tsv \

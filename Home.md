@@ -2,7 +2,7 @@
 
 Welcome to the rybasom-paper wiki!
 
-Here you can (not yet) find information about how to use each particular script in this repo.
+Here you can find information about how to use each particular script in this repo.
 
 ## The filtering pipeline
 
@@ -28,7 +28,13 @@ Here you can (not yet) find information about how to use each particular script 
 
 11. [find_repeats.py.py](https://github.com/masikol/rybasom-paper/wiki/find_repeats)
 
-12. 
+12. [drop_repeats.py](https://github.com/masikol/rybasom-paper/wiki/drop_repeats)
+
+13. [get_taxIDs.py](https://github.com/masikol/rybasom-paper/wiki/get_taxIDs)
+
+14. [add_taxonomy_names](https://github.com/masikol/rybasom-paper/wiki/add_taxonomy_names)
+
+15. [annotate_seq_names](https://github.com/masikol/rybasom-paper/wiki/annotate_seq_names)
 
 ## The exploration scripts
 

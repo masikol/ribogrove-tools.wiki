@@ -6,7 +6,7 @@ The script finds repeats in gene sequences using [RepeatFinder](https://github.c
 
 ### Input files:
 
-1. `-f / --in-fasta-file` -- an input fasta file of genes sequences. This file is the output of the script `drop_aberrant_genes.py`. Mandatory.
+1. `-f / --in-fasta-file` -- an input fasta file of gene sequences. This file is the output of the script `drop_aberrant_genes.py`. Mandatory.
 
 ### Output files:
 

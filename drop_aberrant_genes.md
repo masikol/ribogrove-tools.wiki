@@ -26,7 +26,7 @@ The script discards aberrant gene sequences basing on results of the script `fin
 ## Usage
 
 ```bash
-python3 find_aberrant_genes.py \
+python3 drop_aberrant_genes.py \
   -f <INPUT_FASTA_FILE> \
   -a <MERGED_FILE_OF_OF_NCBI_DATA> \
   --non-aberrant-seqIDs <NON_ABERRANT_SEQID_FILE> \
@@ -39,7 +39,7 @@ python3 find_aberrant_genes.py \
 ### An example with the files from the demo
 
 ```bash
-python3 find_aberrant_genes.py \
+python3 drop_aberrant_genes.py \
   -f gene_seqs/demo_bacteria_gene_seqs_no_NNN.fasta \
   -a demo_bacteria_refseq_accs_merged.tsv \
   --non-aberrant-seqIDs aberrations_and_heterogeneity/non_aberrant_seqIDs.txt \

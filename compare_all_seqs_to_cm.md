@@ -28,7 +28,7 @@ The following Rfam families were used: `RF00177` for bacteria, and `RF01959` for
 ## Usage
 
 ```bash
-python3 assign_genome_categories.py \
+python3 compare_all_seqs_to_cm.py \
   -f <INPUT_FASTA_FILE> \
   -o <OUTPUT_DIRECTORY> \
   --cmscan <CMSCAN_EXECUTABLE> \
@@ -41,7 +41,7 @@ python3 assign_genome_categories.py \
 Well, `cmscan`, `cmpress`, and Rfam `.cm` file are not bundled with the demo, and we will assume that these files are in the working directory (`./`).
 
 ```bash
-python3 assign_genome_categories.py \
+python3 compare_all_seqs_to_cm.py \
   -f gene_seqs/demo_bacteria_gene_seqs_no_NNN.fasta \
   -o aberrations_and_heterogeneity \
   --cmscan ./cmscan \
