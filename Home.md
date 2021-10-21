@@ -32,9 +32,11 @@ Here you can find information about how to use each particular script in this re
 
 13. [get_taxIDs.py](https://github.com/masikol/rybasom-paper/wiki/get_taxIDs)
 
-14. [add_taxonomy_names](https://github.com/masikol/rybasom-paper/wiki/add_taxonomy_names)
+14. [pergenome_2_pergene_taxIDs.py](https://github.com/masikol/rybasom-paper/wiki/pergenome_2_pergene_taxIDs)
 
-15. [annotate_seq_names](https://github.com/masikol/rybasom-paper/wiki/annotate_seq_names)
+15. [add_taxonomy_names.py](https://github.com/masikol/rybasom-paper/wiki/add_taxonomy_names)
+
+16. [annotate_seq_names.py](https://github.com/masikol/rybasom-paper/wiki/annotate_seq_names)
 
 ## The exploration scripts
 
