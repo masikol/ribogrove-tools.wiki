@@ -15,3 +15,5 @@ Here you can (not yet) find information about how to use each particular script 
 6. [drop_NNN.py](https://github.com/masikol/rybasom-paper/wiki/drop_NNN)
 
 7. [assign_genome_categories](https://github.com/masikol/rybasom-paper/wiki/assign_genome_categories)
+
+8. [compare_all_seqs_to_cm](https://github.com/masikol/rybasom-paper/wiki/compare_all_seqs_to_cm)

@@ -8,23 +8,23 @@ If the GenBank file of a genomic sequence does not include the statement that it
 
 ### Input files:
 
-1. `-i / --assm-acc-file` -- a TSV file of 4 columns: (`ass_id`, `gi_number`, `acc`, `title`). This file is the output of the script `merge_assID2acc_and_remove_WGS.py`.
+1. `-i / --assm-acc-file` -- a TSV file of 4 columns: (`ass_id`, `gi_number`, `acc`, `title`). This file is the output of the script `merge_assID2acc_and_remove_WGS.py`. Mandatory.
 
-2. `-g/--gbk-dir` -- the directory where the downloaded `.gbk.gz` files are located (see script `download_genomes.py`).
+2. `-g/--gbk-dir` -- the directory where the downloaded `.gbk.gz` files are located (see script `download_genomes.py`). Mandatory.
 
 ### Output files:
 
-1. `-o / --out-fasta` -- a fasta file containing sequences of extracted genes.
+1. `-o / --out-fasta` -- a fasta file containing sequences of extracted genes. Mandatory.
 
-2. `-s / --out-stats` -- a file with per-replicon statistics of extracted 16S genes: how many genes, minimum/maximum length etc.
+2. `-s / --out-stats` -- a file with per-replicon statistics of extracted 16S genes: how many genes, minimum/maximum length etc. Mandatory.
 
 ### Dependencies:
 
-1. `--cmsearch` -- a `cmsearch` program executable from [Infernal](http://eddylab.org/infernal/). Please, use Infernal 1.1.1 with this script, to be fully consistent with the PGAP.
+1. `--cmsearch` -- a `cmsearch` program executable from [Infernal](http://eddylab.org/infernal/). Please, use Infernal 1.1.1 with this script, to be fully consistent with the PGAP. Mandatory.
 
-2. `-r / --rfam-family-cm` -- an (uncompressed) `.cm` file containing a Rfam's (version 12.0) covariance models: ftp://ftp.ebi.ac.uk/pub/databases/Rfam/12.0/Rfam.cm.gz
+2. `-r / --rfam-family-cm` -- an (uncompressed) `.cm` file containing a Rfam's (version 12.0) covariance models: ftp://ftp.ebi.ac.uk/pub/databases/Rfam/12.0/Rfam.cm.gz. Mandatory.
 
-3. `--seqkit` -- a `seqkit` executable: [github.com/shenwei356/seqkit](github.com/shenwei356/seqkit).
+3. `--seqkit` -- a `seqkit` executable: [github.com/shenwei356/seqkit](github.com/shenwei356/seqkit). Mandatory.
 
 ## Usage
 

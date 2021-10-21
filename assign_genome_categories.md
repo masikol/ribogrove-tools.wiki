@@ -16,21 +16,21 @@ The script assigns categories to downlaoded genomes. Categories are assigned acc
 
 ### Input files:
 
-1. `-f / --all-fasta-file` -- a fasta file with all extracted genes sequences. This file is the output of the script `extract_16S.py`.
+1. `-f / --all-fasta-file` -- a fasta file with all extracted genes sequences. This file is the output of the script `extract_16S.py`. Mandatory.
 
-2. `-s / --all-stats-file` -- a file with per-replicon statistics of input 16S gene sequences. This file is the output of the script `extract_16S.py`, too.
+2. `-s / --all-stats-file` -- a file with per-replicon statistics of input 16S gene sequences. This file is the output of the script `extract_16S.py`, too. Mandatory.
 
-3. `-g / --gbk-dir` -- the directory where the downloaded `.gbk.gz` files are located (see script `download_genomes.py`).
+3. `-g / --gbk-dir` -- the directory where the downloaded `.gbk.gz` files are located (see script `download_genomes.py`). Mandatory.
 
 ### Output files:
 
-1. `-o / --outfile` -- an output file mapping seqIDs (and Assembly IDs) to categories.
+1. `-o / --outfile` -- an output file mapping seqIDs (and Assembly IDs) to categories. Mandatory.
 
-2. `-l / --seqtech-logfile` -- a log file to track if sequence technology is successfully extracted from all genomes where it is specified. "Seqtech" means SEQuencing TECHnology
+2. `-l / --seqtech-logfile` -- a log file to track if sequence technology is successfully extracted from all genomes where it is specified. "Seqtech" means SEQuencing TECHnology. Mandatory.
 
 ### Dependencies:
 
-1. `--seqkit` -- a `seqkit` executable: [github.com/shenwei356/seqkit](github.com/shenwei356/seqkit).
+1. `--seqkit` -- a `seqkit` executable: [github.com/shenwei356/seqkit](github.com/shenwei356/seqkit). Mandatory.
 
 
 ## Usage

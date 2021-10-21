@@ -6,13 +6,13 @@ The script downloads annotated genome sequences in GenBank format from the GenBa
 
 ### Input files:
 
-1. `-i / --assm-acc-file` is a TSV file of 4 columns: (`ass_id`, `gi_number`, `acc`, `title`). This file is the output of the script `merge_assID2acc_and_remove_WGS.py`.
+1. `-i / --assm-acc-file` is a TSV file of 4 columns: (`ass_id`, `gi_number`, `acc`, `title`). This file is the output of the script `merge_assID2acc_and_remove_WGS.py`. Mandatory.
 
 ### Output files:
 
-1. `-o / --outdir` -- a directory where output `.gbk.gz` will be located.
+1. `-o / --outdir` -- a directory where output `.gbk.gz` will be located. Mandatory.
 
-2. `-l / --log-file` -- a log file, which will contain information about errors. If a record is successfully downloaded, the the script will write "ok" to the correcponding line of log file.
+2. `-l / --log-file` -- a log file, which will contain information about errors. If a record is successfully downloaded, the the script will write "ok" to the correcponding line of log file. Mandatory.
 
 ## Usage
 

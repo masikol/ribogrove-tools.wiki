@@ -12,13 +12,13 @@ The output file (`-o` option) is a TSV file of 4 columns (`ass_id`, `gi_number`,
 
 ### Input files:
 
-1. `-s / --assm-2-gi-file` -- input TSV file mapping Assembly IDs to RefSeq GI numbers.
+1. `-s / --assm-2-gi-file` -- input TSV file mapping Assembly IDs to RefSeq GI numbers. Mandatory.
 
-2. `-c / --gi-2-acc-file` -- input TSV file mapping RefSeq GI numbers to RefSeq ACCESSION.VERSIONs and titles.
+2. `-c / --gi-2-acc-file` -- input TSV file mapping RefSeq GI numbers to RefSeq ACCESSION.VERSIONs and titles. Mandatory.
 
 ### Output files:
 
-1. `-o / --outfile` -- output TSV files where Assembly IDs are mapped to ACCESSION.VERSIONs and RefSeq Titles.
+1. `-o / --outfile` -- output TSV files where Assembly IDs are mapped to ACCESSION.VERSIONs and RefSeq Titles. Mandatory.
 
 ## Usage
 
