@@ -1,6 +1,10 @@
+# RybaSom paper wiki.
+
 Welcome to the rybasom-paper wiki!
 
 Here you can (not yet) find information about how to use each particular script in this repo.
+
+## The filtering pipeline
 
 1. [assembly2refseq_id.py](https://github.com/masikol/rybasom-paper/wiki/assembly2gi_numbers)
 
@@ -17,3 +21,11 @@ Here you can (not yet) find information about how to use each particular script 
 7. [assign_genome_categories](https://github.com/masikol/rybasom-paper/wiki/assign_genome_categories)
 
 8. [compare_all_seqs_to_cm](https://github.com/masikol/rybasom-paper/wiki/compare_all_seqs_to_cm)
+
+9. [find_aberrant_genes](https://github.com/masikol/rybasom-paper/wiki/find_aberrant_genes)
+
+10. [drop_aberrant_genes](https://github.com/masikol/rybasom-paper/wiki/drop_aberrant_genes)
+
+11. 
+
+## The exploration scripts
