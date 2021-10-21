@@ -1,6 +1,6 @@
 # assembly2gi_numbers.py
 
-The script takes IDs of the NCBI Assembly database from an input file and finds corresponding RefSeq GI numbers using [elink utility](https://www.ncbi.nlm.nih.gov/books/NBK25497/). The script writes result to the output TSV file of 2 columns (ass_id, gi_numbers), thus mapping Assembly IDs to RefSeq GI numbers.
+The script takes IDs of the NCBI Assembly database from an input file and finds corresponding RefSeq GI numbers using [elink utility](https://www.ncbi.nlm.nih.gov/books/NBK25497/). The script writes result to the output TSV file of 2 columns (`ass_id`, `gi_numbers`), thus mapping Assembly IDs to RefSeq GI numbers.
 
 For example, the script takes Assembly ID [10601591](https://www.ncbi.nlm.nih.gov/assembly/10601591/) and finds corresponding RefSeq record [2075061612](https://www.ncbi.nlm.nih.gov/nuccore/2075061612).
 
@@ -25,5 +25,5 @@ python3 assembly2gi_numbers.py -i <ASSEMBLY_IDS_FILE> -o <OUTPUT_FILE>
 ```bash
 python3 assembly2gi_numbers.py \
   --assm-id-file demo_assembly_ids.txt \
-  --outfile demo_bacteria_assembly_2_refseq.tsv
+  --outfile demo_bacteria_assembly_2_GI.tsv
 ```
