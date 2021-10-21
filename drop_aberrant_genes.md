@@ -16,11 +16,11 @@ The script discards aberrant gene sequences basing on results of the script `fin
 
 ### Output files:
 
-1. `--non-aberrant-fasta-file` -- the output fasta file of non-aberrant gene sequences.
+1. `--non-aberrant-fasta-file` -- the output fasta file of non-aberrant gene sequences. Mandatory.
 
-2. `--aberrant-fasta-file` -- the output fasta file of aberrant gene sequences
+2. `--aberrant-fasta-file` -- the output fasta file of aberrant gene sequences. Mandatory.
 
-3. `--out-stats-file` -- the output TSV file of per-replicon statistics of non-aberrant sequences.
+3. `--out-stats-file` -- the output TSV file of per-replicon statistics of non-aberrant sequences. Mandatory.
 
 
 ## Usage

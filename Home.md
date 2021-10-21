@@ -18,14 +18,18 @@ Here you can (not yet) find information about how to use each particular script 
 
 6. [drop_NNN.py](https://github.com/masikol/rybasom-paper/wiki/drop_NNN)
 
-7. [assign_genome_categories](https://github.com/masikol/rybasom-paper/wiki/assign_genome_categories)
+7. [assign_genome_categories.py](https://github.com/masikol/rybasom-paper/wiki/assign_genome_categories)
 
-8. [compare_all_seqs_to_cm](https://github.com/masikol/rybasom-paper/wiki/compare_all_seqs_to_cm)
+8. [compare_all_seqs_to_cm.py](https://github.com/masikol/rybasom-paper/wiki/compare_all_seqs_to_cm)
 
-9. [find_aberrant_genes](https://github.com/masikol/rybasom-paper/wiki/find_aberrant_genes)
+9. [find_aberrant_genes.py](https://github.com/masikol/rybasom-paper/wiki/find_aberrant_genes)
 
-10. [drop_aberrant_genes](https://github.com/masikol/rybasom-paper/wiki/drop_aberrant_genes)
+10. [drop_aberrant_genes.py](https://github.com/masikol/rybasom-paper/wiki/drop_aberrant_genes)
 
-11. 
+11. [find_repeats.py.py](https://github.com/masikol/rybasom-paper/wiki/find_repeats)
+
+12. 
 
 ## The exploration scripts
+
+1. 
