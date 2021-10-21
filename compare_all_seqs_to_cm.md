@@ -1,0 +1,50 @@
+# compare_all_seqs_to_cm.py
+
+The script compares gene sequences to a specific Rfam covariance model to detect truncated genes and to detect pivotal genes.
+
+The following Rfam families were used: `RF00177` for bacteria, and `RF01959` for archaea.
+
+## Command line arguments
+
+### Input files:
+
+1. `-f / --in-fasta-file` -- an input fasta file of SSU gene sequences. This file is the output of the script `drop_NNN.py`.
+
+### Output files:
+
+1. `-o / --outdir` -- the output directory for output files:
+   - the file `cmscan_output_table.tblout`. It is a TSV file of comparison statistics: similariry score, dlignment coordinates etc.
+   - the file `cmscan_output.txt` -- a txt file, which contains complete output of `cmscan`.
+
+
+### Dependencies:
+
+1. `--cmscan` -- a `cmscan` executable from [Infernal](http://eddylab.org/infernal/). We prefer to use the latest version of Infernal here (version 1.1.4).
+
+2. `--cmpress` -- a `cmpress` executable from [Infernal](http://eddylab.org/infernal/). We prefer to use the latest version of Infernal here (version 1.1.4).
+
+3. `-r / --rfam-family-cm` -- an (uncompressed) `.cm` file containing a Rfam's (version 14.6) covariance models: ftp://ftp.ebi.ac.uk/pub/databases/Rfam/14.6/Rfam.cm.gz. Here, we prefer to use the latest verison of Rfam (version 14.6).
+
+## Usage
+
+```bash
+python3 assign_genome_categories.py \
+  -f <INPUT_FASTA_FILE> \
+  -o <OUTPUT_DIRECTORY> \
+  --cmscan <CMSCAN_EXECUTABLE> \
+  --cmpress <CMPRESS_EXECUTABLE> \
+  --rfam-family-cm <RFAM_MODELS_FILE>
+```
+
+### An example with the files from the demo
+
+Well, `cmscan`, `cmpress`, and Rfam `.cm` file are not bundled with the demo, and we will assume that these files are in the working directory (`./`).
+
+```bash
+python3 assign_genome_categories.py \
+  -f gene_seqs/demo_bacteria_gene_seqs_no_NNN.fasta \
+  -o aberrations_and_heterogeneity \
+  --cmscan ./cmscan \
+  --cmpress ./cmpress \
+  --rfam-family-cm ./Rfam_14.6.cm
+```

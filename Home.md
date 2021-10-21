@@ -13,3 +13,5 @@ Here you can (not yet) find information about how to use each particular script 
 5. [extract_16S.py](https://github.com/masikol/rybasom-paper/wiki/extract_16S)
 
 6. [drop_NNN.py](https://github.com/masikol/rybasom-paper/wiki/drop_NNN)
+
+7. [assign_genome_categories](https://github.com/masikol/rybasom-paper/wiki/assign_genome_categories)

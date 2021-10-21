@@ -22,7 +22,7 @@ If the GenBank file of a genomic sequence does not include the statement that it
 
 1. `--cmsearch` -- a `cmsearch` program executable from [Infernal](http://eddylab.org/infernal/). Please, use Infernal 1.1.1 with this script, to be fully consistent with the PGAP.
 
-2. `-r / --rfam-family-cm` -- a `.cm` file containing a Rfam's (version 12.0) covariance models: ftp://ftp.ebi.ac.uk/pub/databases/Rfam/12.0/Rfam.cm.gz
+2. `-r / --rfam-family-cm` -- an (uncompressed) `.cm` file containing a Rfam's (version 12.0) covariance models: ftp://ftp.ebi.ac.uk/pub/databases/Rfam/12.0/Rfam.cm.gz
 
 3. `--seqkit` -- a `seqkit` executable: [github.com/shenwei356/seqkit](github.com/shenwei356/seqkit).
 
@@ -50,6 +50,6 @@ python3 extract_16S.py \
   -o gene_seqs/demo_bacteria_all_collected.fasta \
   -s gene_seqs/demo_bacteria_all_collected_stats.tsv \
   --cmsearch ./cmsearch \
-  --rfam-family-cm ./RF00177_12.0.cm \
+  --rfam-family-cm ./Rfam_12.0.cm \
   --seqkit ./seqkit
 ```
