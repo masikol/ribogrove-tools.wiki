@@ -17,13 +17,15 @@ For example, the script takes Assembly ID [10601591](https://www.ncbi.nlm.nih.go
 ## Usage
 
 ```bash
-python3 assembly2gi_numbers.py -i <ASSEMBLY_IDS_FILE> -o <OUTPUT_FILE>
+python3 assembly2gi_numbers.py \
+  -i <ASSEMBLY_IDS_FILE> \
+  -o <OUTPUT_FILE>
 ```
 
-### Example with files from the demo
+### An example with the files from the demo
 
 ```bash
 python3 assembly2gi_numbers.py \
-  --assm-id-file demo_assembly_ids.txt \
-  --outfile demo_bacteria_assembly_2_GI.tsv
+  -i demo_assembly_ids.txt \
+  -o demo_bacteria_assembly_2_GI.tsv
 ```

@@ -29,11 +29,11 @@ python3 merge_assID2acc_and_remove_WGS.py \
   -o <OUTFILE>
 ```
 
-### Example with files from the demo
+### An example with the files from the demo
 
 ```bash
 python3 merge_assID2acc_and_remove_WGS.py \
-  --assm-2-gi-file demo_bacteria_assembly_2_GI.tsv \
-  --gi-2-acc-file demo_bacteria_refseq_accs.tsv \
-  --outfile demo_bacteria_refseq_accs_merged.tsv
+  -s demo_bacteria_assembly_2_GI.tsv \
+  -c demo_bacteria_refseq_accs.tsv \
+  -o demo_bacteria_refseq_accs_merged.tsv
 ```

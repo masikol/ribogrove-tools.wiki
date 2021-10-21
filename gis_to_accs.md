@@ -17,13 +17,15 @@ For example, the script takes GI number [2075061612](https://www.ncbi.nlm.nih.go
 ## Usage
 
 ```bash
-python3 gis_to_accs.py -i <INPUT_TSV_FILE> -o <OUTPUT_FILE>
+python3 gis_to_accs.py \
+  -i <INPUT_TSV_FILE> \
+  -o <OUTPUT_FILE>
 ```
 
-### Example with files from the demo
+### An example with the files from the demo
 
 ```bash
 python3 gis_to_accs.py \
-  --gi-file demo_bacteria_assembly_2_GI.tsv \
-  --outfile demo_bacteria_refseq_accs.tsv
+  -i demo_bacteria_assembly_2_GI.tsv \
+  -o demo_bacteria_refseq_accs.tsv
 ```
