@@ -7,3 +7,9 @@ Here you can (not yet) find information about how to use each particular script 
 2. [gis_to_accs.py](https://github.com/masikol/rybasom-paper/wiki/gis_to_accs)
 
 3. [merge_assID2acc_and_remove_WGS.py](https://github.com/masikol/rybasom-paper/wiki/merge_assID2acc_and_remove_WGS)
+
+4. [download_genomes.py](https://github.com/masikol/rybasom-paper/wiki/download_genomes)
+
+5. [extract_16S.py](https://github.com/masikol/rybasom-paper/wiki/extract_16S)
+
+6. [drop_NNN.py](https://github.com/masikol/rybasom-paper/wiki/drop_NNN)
