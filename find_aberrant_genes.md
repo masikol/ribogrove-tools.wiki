@@ -42,7 +42,7 @@ This directory will contain the following files:
 
 ### Parameters:
 
-1. `--deletion-len-threshold` -- a threshold value for length of an deletion. If deletion has length higher than this value, gene having this deletion will regarded as an aberrant gene. Integer number > 0. Mandatory.
+1. `--deletion-len-threshold` -- a threshold value for length of an deletion. If deletion has length higher than this value, gene having this deletion will be regarded as an aberrant gene. Integer number > 0. Mandatory.
 
 
 ## Usage

@@ -62,4 +62,4 @@ Here you can find information about how to use each particular script in this re
 
 5. [check_primers_mfeprimer.py](https://github.com/masikol/rybasom-paper/wiki/check_primers_mfeprimer)
 
-6. 
+6. [seq_logos/logo_making.ipynb](https://github.com/masikol/rybasom-paper/wiki/logo_making)

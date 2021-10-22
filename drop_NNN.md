@@ -16,7 +16,7 @@ The script discards gene sequences, which originate from the genomes containing 
 
 1. `--out-fasta-file` -- a fasta file containing no sequences with NNN. Mandatory.
 
-2. `--out-stats-file` -- a TSV file containing per-replicon statistics for output fasta file ("no NNN" one). Mandatory.
+2. `--out-stats-file` -- a TSV file containing per-replicon statistics for the output fasta file ("no NNN" one). Mandatory.
 
 3. `--NNN-outfile` -- a fasta file containing sequences with NNN. Mandatory.
 

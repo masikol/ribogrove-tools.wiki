@@ -7,17 +7,17 @@ Taxonomy is taxon names at the following levels: superkingdom (domain), phylum, 
 
 ### Input files:
 
-1. `--per-genome-taxid-file` -- a TSV file mapping Assembly IDs to taxIDs. This file is the output of the script `get_taxIDs.py`.
+1. `--per-genome-taxid-file` -- a TSV file mapping Assembly IDs to taxIDs. This file is the output of the script `get_taxIDs.py`. Mandatory.
 
-2. `--per-gene-taxid-file` -- a TSV file mapping genes seqIDs to taxIDs. This file is the output of the script `pergenome_2_pergene_taxIDs.py`.
+2. `--per-gene-taxid-file` -- a TSV file mapping genes seqIDs to taxIDs. This file is the output of the script `pergenome_2_pergene_taxIDs.py`. Mandatory.
 
-3. `--ranked-lineage` -- the file `rankedlineage.tsv` from NCBI's new_taxdump archive.
+3. `--ranked-lineage` -- the file `rankedlineage.tsv` from NCBI's new_taxdump archive. Mandatory.
 
 ### Output files:
 
-1. `--per-genome-outfile` -- a TSV file mapping Assembly IDs to taxonomy.
+1. `--per-genome-outfile` -- a TSV file mapping Assembly IDs to taxonomy. Mandatory.
 
-2. `--per-gene-outfile` -- a TSV file mapping RybaSom seqIDs to taxonomy.
+2. `--per-gene-outfile` -- a TSV file mapping RybaSom seqIDs to taxonomy. Mandatory.
 
 ## Usage
 
