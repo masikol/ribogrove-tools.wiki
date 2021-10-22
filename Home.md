@@ -59,3 +59,7 @@ Here you can find information about how to use each particular script in this re
 3. [merge_bases_categories_taxonomy.py](https://github.com/masikol/rybasom-paper/wiki/merge_bases_categories_taxonomy)
 
 4. [calculate_entropy.py](https://github.com/masikol/rybasom-paper/wiki/calculate_entropy)
+
+5. [check_primers_mfeprimer.py](https://github.com/masikol/rybasom-paper/wiki/check_primers_mfeprimer)
+
+6. 
