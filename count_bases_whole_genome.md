@@ -17,7 +17,7 @@ The script counts bases in the genome sequences in `.gbk.gz` files: bases `A`, `
 ## Usage
 
 ```bash
-python3 count_bases.py \
+python3 count_bases_whole_genome.py \
     -a demo_bacteria_refseq_accs_merged.tsv \
     -g genomes-data/gbk  \
     -o some_WG_bases_counts.tsv

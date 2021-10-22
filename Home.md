@@ -56,4 +56,6 @@ Here you can find information about how to use each particular script in this re
 
 2. [count_bases_whole_genome.py](https://github.com/masikol/rybasom-paper/wiki/count_bases_whole_genome)
 
-3. 
+3. [merge_bases_categories_taxonomy.py](https://github.com/masikol/rybasom-paper/wiki/merge_bases_categories_taxonomy)
+
+4. 
