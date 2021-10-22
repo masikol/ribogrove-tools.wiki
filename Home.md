@@ -54,4 +54,6 @@ Here you can find information about how to use each particular script in this re
 
 1. [count_bases.py](https://github.com/masikol/rybasom-paper/wiki/count_bases)
 
-2. 
+2. [count_bases_whole_genome.py](https://github.com/masikol/rybasom-paper/wiki/count_bases_whole_genome)
+
+3. 
