@@ -6,7 +6,7 @@ Here you can find information about how to use each particular script in this re
 
 ## The filtering pipeline
 
-### Download annotated genome sequences in GenBank format from RefSeq.
+### Scripts for the step 1. Download annotated genome sequences from RefSeq
 
 1. [assembly2refseq_id.py](https://github.com/masikol/rybasom-paper/wiki/assembly2gi_numbers)
 
@@ -16,11 +16,11 @@ Here you can find information about how to use each particular script in this re
 
 4. [download_genomes.py](https://github.com/masikol/rybasom-paper/wiki/download_genomes)
 
-### Extract 16S rRNA gene sequences from downloaded genomes
+### Scripts for the step 2. Extract 16S rRNA gene sequences
 
 5. [extract_16S.py](https://github.com/masikol/rybasom-paper/wiki/extract_16S)
 
-### Remove partial sequences (i.e. perform filtering)
+### Scripts for the step 3. Remove partial sequences (i.e. perform filtering)
 
 6. [drop_NNN.py](https://github.com/masikol/rybasom-paper/wiki/drop_NNN)
 
@@ -36,7 +36,7 @@ Here you can find information about how to use each particular script in this re
 
 12. [drop_repeats.py](https://github.com/masikol/rybasom-paper/wiki/drop_repeats)
 
-### Annotate result sequences with taxonomy data and genome categories.
+### Scripts for the step 4. Annotate result sequences
 
 #### Get taxonomy data from the NCBI Taxonomy database
 
@@ -46,10 +46,12 @@ Here you can find information about how to use each particular script in this re
 
 15. [add_taxonomy_names.py](https://github.com/masikol/rybasom-paper/wiki/add_taxonomy_names)
 
-### Actually annotate sequences
+#### Actually annotate sequences
 
 16. [annotate_seq_names.py](https://github.com/masikol/rybasom-paper/wiki/annotate_seq_names)
 
 ## The exploration scripts
 
-1. 
+1. [count_bases.py](https://github.com/masikol/rybasom-paper/wiki/count_bases)
+
+2. 
