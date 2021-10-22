@@ -6,15 +6,15 @@ The script merges all info about the gene sequences (nucleotide composition, cat
 
 ### Input files:
 
-1. `-b / --bases-file` -- a input TSV file with counted bases ouputed by the script `count_bases.py`. This is the file, which is the output of th script `count_bases.py`.
+1. `-b / --bases-file` -- a input TSV file with counted bases ouputed by the script `count_bases.py`. This is the file, which is the output of th script `count_bases.py`. Mandatory.
 
-2. `-c / --categories-file` -- the per-gene TSV file of categories info. This is the file, which is the output of th script `assign_genome_categories.py`.
+2. `-c / --categories-file` -- the per-gene TSV file of categories info. This is the file, which is the output of th script `assign_genome_categories.py`. Mandatory.
 
-3. `-t / --taxonomy-file` -- the per-gene taxonomy file. This is the file, which is the output of th script `add_taxonomy_names.py`.
+3. `-t / --taxonomy-file` -- the per-gene taxonomy file. This is the file, which is the output of th script `add_taxonomy_names.py`. Mandatory.
 
 ### Output files:
 
-1. `-o / --outfile` -- an output TSV file.
+1. `-o / --outfile` -- an output TSV file. Mandatory.
 
 ## Usage
 
