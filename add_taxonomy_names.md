@@ -17,7 +17,7 @@ Taxonomy is taxon names at the following levels: superkingdom (domain), phylum, 
 
 1. `--per-genome-outfile` -- a TSV file mapping Assembly IDs to taxonomy. Mandatory.
 
-2. `--per-gene-outfile` -- a TSV file mapping RybaSom seqIDs to taxonomy. Mandatory.
+2. `--per-gene-outfile` -- a TSV file mapping RiboGrove seqIDs to taxonomy. Mandatory.
 
 ## Usage
 

@@ -14,9 +14,9 @@ The script finds repeats in gene sequences using [RepeatFinder](https://github.c
 
 The output file contains the following columns:
 
-- `seqID` -- RybaSom sequence identifier;
+- `seqID` -- RiboGrove sequence identifier;
 
-- `r1_start`, `r1_end`, `r2_start`, `r2_end` -- cordinates of repeats within RybaSom sequences;
+- `r1_start`, `r1_end`, `r2_start`, `r2_end` -- cordinates of repeats within RiboGrove sequences;
 
 - `rep_len` -- repeat length;
 
