@@ -1,6 +1,6 @@
-# RiboGrove paper wiki.
+# RiboGrove tools wiki.
 
-Welcome to the ribogrove-paper wiki!
+Welcome to the ribogrove-tools wiki!
 
 Here you can find information about how to use each particular script in this repo.
 
@@ -8,58 +8,58 @@ Here you can find information about how to use each particular script in this re
 
 ### Scripts for step 1. Download annotated genome sequences from RefSeq
 
-1. [filter_refseq_catalog.py](https://github.com/masikol/ribogrove-paper/wiki/filter_refseq_catalog)
+1. [filter_refseq_catalog.py](https://github.com/masikol/ribogrove-tools/wiki/filter_refseq_catalog)
 
-2. [assembly2gi_numbers.py](https://github.com/masikol/ribogrove-paper/wiki/assembly2gi_numbers)
+2. [assembly2gi_numbers.py](https://github.com/masikol/ribogrove-tools/wiki/assembly2gi_numbers)
 
-3. [gis_to_accs.py](https://github.com/masikol/ribogrove-paper/wiki/gis_to_accs)
+3. [gis_to_accs.py](https://github.com/masikol/ribogrove-tools/wiki/gis_to_accs)
 
-4. [merge_assID2acc_and_remove_WGS.py](https://github.com/masikol/ribogrove-paper/wiki/merge_assID2acc_and_remove_WGS)
+4. [merge_assID2acc_and_remove_WGS.py](https://github.com/masikol/ribogrove-tools/wiki/merge_assID2acc_and_remove_WGS)
 
-5. [download_genomes.py](https://github.com/masikol/ribogrove-paper/wiki/download_genomes)
+5. [download_genomes.py](https://github.com/masikol/ribogrove-tools/wiki/download_genomes)
 
 ### Scripts for step 2. Extract 16S rRNA gene sequences
 
-6. [extract_16S.py](https://github.com/masikol/ribogrove-paper/wiki/extract_16S)
+6. [extract_16S.py](https://github.com/masikol/ribogrove-tools/wiki/extract_16S)
 
 ### Scripts for step 3. Collect NCBI taxonomy data for the downloaded genomes
 
-7. [get_taxIDs_from_catalog.py](https://github.com/masikol/ribogrove-paper/wiki/get_taxIDs_from_catalog)
+7. [get_taxIDs_from_catalog.py](https://github.com/masikol/ribogrove-tools/wiki/get_taxIDs_from_catalog)
 
-8. [pergenome_2_pergene_taxIDs.py](https://github.com/masikol/ribogrove-paper/wiki/pergenome_2_pergene_taxIDs)
+8. [pergenome_2_pergene_taxIDs.py](https://github.com/masikol/ribogrove-tools/wiki/pergenome_2_pergene_taxIDs)
 
-9. [add_taxonomy_names.py](https://github.com/masikol/ribogrove-paper/wiki/add_taxonomy_names)
+9. [add_taxonomy_names.py](https://github.com/masikol/ribogrove-tools/wiki/add_taxonomy_names)
 
 ### Scripts for step 4. Filtering: removal of partial sequences
 
-10. [assign_genome_categories.py](https://github.com/masikol/ribogrove-paper/wiki/assign_genome_categories)
+10. [assign_genome_categories.py](https://github.com/masikol/ribogrove-tools/wiki/assign_genome_categories)
 
-11. [drop_NNN.py](https://github.com/masikol/ribogrove-paper/wiki/drop_NNN)
+11. [drop_NNN.py](https://github.com/masikol/ribogrove-tools/wiki/drop_NNN)
 
-12. [compare_all_seqs_to_cm.py](https://github.com/masikol/ribogrove-paper/wiki/compare_all_seqs_to_cm)
+12. [compare_all_seqs_to_cm.py](https://github.com/masikol/ribogrove-tools/wiki/compare_all_seqs_to_cm)
 
-13. [find_aberrant_genes.py](https://github.com/masikol/ribogrove-paper/wiki/find_aberrant_genes)
+13. [find_aberrant_genes.py](https://github.com/masikol/ribogrove-tools/wiki/find_aberrant_genes)
 
-14. [drop_aberrant_genes.py](https://github.com/masikol/ribogrove-paper/wiki/drop_aberrant_genes)
+14. [drop_aberrant_genes.py](https://github.com/masikol/ribogrove-tools/wiki/drop_aberrant_genes)
 
-15. [find_repeats.py.py](https://github.com/masikol/ribogrove-paper/wiki/find_repeats)
+15. [find_repeats.py.py](https://github.com/masikol/ribogrove-tools/wiki/find_repeats)
 
-16. [drop_repeats.py](https://github.com/masikol/ribogrove-paper/wiki/drop_repeats)
+16. [drop_repeats.py](https://github.com/masikol/ribogrove-tools/wiki/drop_repeats)
 
 ### Scripts for step 5. Annotate final gene sequences and prepare additional files
 
-17. [annotate_seq_names.py](https://github.com/masikol/ribogrove-paper/wiki/annotate_seq_names)
+17. [annotate_seq_names.py](https://github.com/masikol/ribogrove-tools/wiki/annotate_seq_names)
 
-18. [count_bases.py](https://github.com/masikol/ribogrove-paper/wiki/count_bases)
+18. [count_bases.py](https://github.com/masikol/ribogrove-tools/wiki/count_bases)
 
-19. [merge_bases_categories_taxonomy.py](https://github.com/masikol/ribogrove-paper/wiki/merge_bases_categories_taxonomy)
+19. [merge_bases_categories_taxonomy.py](https://github.com/masikol/ribogrove-tools/wiki/merge_bases_categories_taxonomy)
 
-20. [calculate_entropy.py](https://github.com/masikol/ribogrove-paper/wiki/calculate_entropy)
+20. [calculate_entropy.py](https://github.com/masikol/ribogrove-tools/wiki/calculate_entropy)
 
 ## Exploration scripts
 
-1. [count_bases_whole_genome.py](https://github.com/masikol/ribogrove-paper/wiki/count_bases_whole_genome)
+1. [count_bases_whole_genome.py](https://github.com/masikol/ribogrove-tools/wiki/count_bases_whole_genome)
 
-2. [check_primers_mfeprimer.py](https://github.com/masikol/ribogrove-paper/wiki/check_primers_mfeprimer)
+2. [check_primers_mfeprimer.py](https://github.com/masikol/ribogrove-tools/wiki/check_primers_mfeprimer)
 
-3. [seq_logos/logo_making.ipynb](https://github.com/masikol/ribogrove-paper/wiki/logo_making)
+3. [seq_logos/logo_making.ipynb](https://github.com/masikol/ribogrove-tools/wiki/logo_making)
