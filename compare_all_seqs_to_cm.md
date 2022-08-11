@@ -10,6 +10,11 @@ The following Rfam families were used: `RF00177` for bacteria, and `RF01959` for
 
 1. `-f / --in-fasta-file` -- an input fasta file of SSU gene sequences. This file is the output of the script `drop_NNN.py`. Mandatory.
 
+2. `--prev-tblout` -- a file that is the output of this script, but for previous RiboGrove release.
+  Use of previous data will speed up this script dramatically.
+  If you a creating RiboGrove 8.214, then specify `--prev-tblout <TBLOUT_FILE_FOR_RIBOGROVE_7.213>`.
+  Optional.
+
 ### Output files:
 
 1. `-o / --outdir` -- the output directory for the output files (mandatory argument):
@@ -47,4 +52,17 @@ python3 compare_all_seqs_to_cm.py \
   --cmscan ./cmscan \
   --cmpress ./cmpress \
   --rfam-family-cm ./Rfam_14.6.cm
+```
+
+
+And with the `--prev-tblout` (file `RiboGrove_workdirs/7.213/bacteria/aberrations_and_heterogeneity/cmscan_output_table.tblout` is not included in the demo):
+
+```bash
+python3 compare_all_seqs_to_cm.py \
+  -f gene_seqs/demo_bacteria_gene_seqs_no_NNN.fasta \
+  -o aberrations_and_heterogeneity \
+  --cmscan ./cmscan \
+  --cmpress ./cmpress \
+  --rfam-family-cm ./Rfam_14.6.cm \
+  --prev-tblout RiboGrove_workdirs/7.213/bacteria/aberrations_and_heterogeneity/cmscan_output_table.tblout
 ```

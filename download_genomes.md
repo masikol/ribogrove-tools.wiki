@@ -2,7 +2,7 @@
 
 The script downloads annotated genome sequences in GenBank format from the GenBank database and saves them all to a local directory. Output files will be all gziped. The script downloads RefSeq records using the [efetch utility](https://www.ncbi.nlm.nih.gov/books/NBK25497/).
 
-Requires Internet connection.
+Requires stable Internet connection.
 
 ## Command line arguments
 

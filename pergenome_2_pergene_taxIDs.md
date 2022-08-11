@@ -1,6 +1,6 @@
 # pergenome_2_pergene_taxIDs.py
 
-The script maps seqIDs to TaxIDs using `--per-genome-taxID-file` file, which is the output of the script `get_taxIDs.py`.
+The script maps seqIDs to TaxIDs using `--per-genome-taxID-file` file, which is the output of the script `get_taxIDs_from_catalog.py`.
 
 ## Command line arguments
 
@@ -10,7 +10,7 @@ The script maps seqIDs to TaxIDs using `--per-genome-taxID-file` file, which is 
 
 2. `-f / --all-fasta-file` -- a fasta file with all extracted genes sequences. This file is the output of the script `extract_16S.py`. Mandatory.
 
-3. `--per-genome-taxID-file` -- a TSV file mapping Assembly IDs to taxIDs. This file is the output of the script `get_taxIDs.py`. Mandatory.
+3. `--per-genome-taxID-file` -- a TSV file mapping Assembly IDs to taxIDs. This file is the output of the script `get_taxIDs_from_catalog.py`. Mandatory.
 
 
 ### Output files:

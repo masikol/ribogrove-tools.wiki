@@ -1,6 +1,6 @@
 # assign_genome_categories.py
 
-The script assigns categories to downlaoded genomes. Categories are assigned according to the reliability of a genome assembly.
+The script assigns categories to downloded genomes. Categories are assigned according to the reliability of a genome assembly.
 
 ### The categories are the following:
 
