@@ -28,6 +28,12 @@ The script assigns categories to downloded genomes. Categories are assigned acco
 
 2. `-l / --seqtech-logfile` -- a log file to track if sequence technology is successfully extracted from all genomes where it is specified. "Seqtech" means SEQuencing TECHnology. Mandatory.
 
+### "Cached" files:
+
+1. `--prev-categories` -- a file of genome categories from the workdir of the previous RiboGrove release. Optional.
+
+2. `--prev-assm-acc-file` -- a file `*_refseq_accs_merged.tsv` from the workdir of the previous RiboGrove release. Optional.
+
 ### Dependencies:
 
 1. `--seqkit` -- a `seqkit` executable: [github.com/shenwei356/seqkit](github.com/shenwei356/seqkit). Mandatory.

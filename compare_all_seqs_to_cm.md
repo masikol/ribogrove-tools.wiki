@@ -21,6 +21,9 @@ The following Rfam families were used: `RF00177` for bacteria, and `RF01959` for
    - the file `cmscan_output_table.tblout`. It is a TSV file of comparison statistics: similariry score, dlignment coordinates etc.
    - the file `cmscan_output.txt` -- a txt file, which contains complete output of `cmscan`.
 
+### "Cached" files:
+
+1. `--prev-tblout` -- the `.tblout` file, which is the output of this script, but for the prevoius RiboGrove release. Optional.
 
 ### Dependencies:
 

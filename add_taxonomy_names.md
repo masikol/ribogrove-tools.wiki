@@ -1,17 +1,20 @@
 # add_taxonomy_names.py
 
-The script takes output file of the script `get_taxIDs.py` and output of the script `pergenome_2_pergene_taxIDs.py` and uses them to map Assembly IDs and seqIDs to taxonomy from file `rankedlineage.dmp` (argument `--ranked-lineage`) from, see https://ftp.ncbi.nlm.nih.gov/pub/taxonomy/new_taxdump .
-Taxonomy is taxon names at the following levels: superkingdom (domain), phylum, class, order, family, genus, species; also term "taxonomy" here include taxIDs and NCBI taxonomy names.
+The script takes output file of the script `get_taxIDs.py` and output of the script `pergenome_2_pergene_taxIDs.py` and uses them to map Assembly IDs and seqIDs to taxonomy from file `rankedlineage.dmp` (argument `--ranked-lineage`), see https://ftp.ncbi.nlm.nih.gov/pub/taxonomy/new_taxdump.
+
+Taxonomy is taxa names at the following levels: superkingdom (domain), phylum, class, order, family, genus, species; and also taxIDs and NCBI taxonomy names of the taxa.
 
 ## Command line arguments
 
 ### Input files:
 
-1. `--per-genome-taxid-file` -- a TSV file mapping Assembly IDs to taxIDs. This file is the output of the script `get_taxIDs.py`. Mandatory.
+1. `-i / --assm-acc-file` -- a TSV file (with header) with Assembly IDs, GI numbers, ACCESSION.VERSION's and titles separated by tabs. This file is the output of the script `merge_assIDs_and_accs.py`. Mandatory.
 
-2. `--per-gene-taxid-file` -- a TSV file mapping genes seqIDs to taxIDs. This file is the output of the script `pergenome_2_pergene_taxIDs.py`. Mandatory.
+2. `--per-genome-taxid-file` -- a TSV file mapping Assembly IDs to taxIDs. This file is the output of the script `get_taxIDs.py`. Mandatory.
 
-3. `--ranked-lineage` -- the file `rankedlineage.tsv` from NCBI's new_taxdump archive. Mandatory.
+3. `--per-gene-taxid-file` -- a TSV file mapping genes seqIDs to taxIDs. This file is the output of the script `pergenome_2_pergene_taxIDs.py`. Mandatory.
+
+4. `--ranked-lineage` -- the file `rankedlineage.tsv` from NCBI's new_taxdump archive. Mandatory.
 
 ### Output files:
 

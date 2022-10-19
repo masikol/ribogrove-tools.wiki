@@ -16,7 +16,7 @@ The script does multiple things:
 
 3. `-t / --cmscan-tblout` -- a TSV file (`.tblout`) of comparison statistics. This file is the output of the script `compare_all_seqs_to_cm.py`. Mandatory.
 
-4. `-c / --conserved-regions-fasta` -- a fasta file of 16S rDNA conserved regions from work "[How conserved are the conserved 16S-rRNA regions?](https://peerj.com/articles/3036/)" (table 5, "NR" sequences, but flanking Ns should be removed). Optional.
+4. `-c / --conserved-regions-fasta` -- a fasta file of 16S rDNA conserved regions from the work "[How conserved are the conserved 16S-rRNA regions?](https://peerj.com/articles/3036/)" (table 5, "NR" sequences, but flanking Ns should be removed). Optional.
 
 ### Output files:
 

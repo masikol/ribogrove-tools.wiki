@@ -8,15 +8,20 @@ If the GenBank file of a genomic sequence does not include the statement that it
 
 ### Input files:
 
-1. `-i / --assm-acc-file` -- a TSV file of 4 columns: (`ass_id`, `gi_number`, `acc`, `title`). This file is the output of the script `merge_assID2acc_and_remove_WGS.py`. Mandatory.
+1. `-i / --assm-acc-file` -- a TSV file of 4 columns: (`ass_id`, `gi_number`, `acc`, `title`). This file is the output of the script `merge_assIDs_and_accs.py`. Mandatory.
 
-2. `-g/--gbk-dir` -- the directory where the downloaded `.gbk.gz` files are located (see script `download_genomes.py`). Mandatory.
+2. `-g / --gbk-dir` -- the directory where the downloaded `.gbk.gz` files are located (see script `download_genomes.py`). Mandatory.
 
 ### Output files:
 
 1. `-o / --out-fasta` -- a fasta file containing sequences of extracted genes. Mandatory.
 
 2. `-s / --out-stats` -- a file with per-replicon statistics of extracted 16S genes: how many genes, minimum/maximum length etc. Mandatory.
+
+### "Cached" files:
+
+1. `--prev-all-genes-fasta` -- a fasta file, which is the output of this script, but for the previous RefSeq release. Optional.
+2. `--prev-all-genes-stats` -- a file with per-replicon statistics, which is the output of this script, but for the previous RefSeq release. Optional.
 
 ### Dependencies:
 

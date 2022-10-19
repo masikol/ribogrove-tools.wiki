@@ -6,7 +6,7 @@ The script counts bases in the genome sequences in `.gbk.gz` files: bases `A`, `
 
 ### Input files:
 
-1. `-a / --ass-acc-file` -- a TSV file of 4 columns: (`ass_id`, `gi_number`, `acc`, `title`). This file is the output of the script `merge_assID2acc_and_remove_WGS.py`. Mandatory.
+1. `-a / --ass-acc-file` -- a TSV file of 4 columns: (`ass_id`, `gi_number`, `acc`, `title`). This file is the output of the script `merge_assIDs_and_accs.py`. Mandatory.
 
 2. `-g / --gbk-dir` -- a directory where `.gbk.gz` files are stored. Mandatory.
 

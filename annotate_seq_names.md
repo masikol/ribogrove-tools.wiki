@@ -6,7 +6,7 @@ The script annotates gene sequences -- adds taxonomy and category info.
 
 ### Input files:
 
-1. `-f/--fasta-seqs-file` -- input fasta file to be annotated. This file is the output of the script `drop_repeats.py`. Mandatory.
+1. `-f / --fasta-seqs-file` -- input fasta file to be annotated. Mandatory.
 
 2. `-t / --per-gene-taxonomy-file` -- a TSV file mapping RiboGrove seqIDs to taxonomy. This file is the output of the script `add_taxonomy_names.py`. Mandatory.
 

@@ -1,6 +1,6 @@
 # count_bases.py
 
-The script counts bases in the sequences in a fasta file: bases `A`, `T`, `G`, `C`, `R`, `Y`, `W`, `S`, `K`, `M`, `H`, `V`, `B`, `D`, `N`.
+The script counts bases in the sequences from a given fasta file: bases `A`, `T`, `G`, `C`, `R`, `Y`, `W`, `S`, `K`, `M`, `H`, `V`, `B`, `D`, `N`.
 
 ## Command line arguments
 

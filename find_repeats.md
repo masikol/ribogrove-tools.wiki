@@ -20,7 +20,7 @@ The output file contains the following columns:
 
 - `rep_len` -- repeat length;
 
-- `rep_seq` -- repeat sequence;
+- `rep_seq` -- repeat sequence.
 
 ## Dependencies:
 
