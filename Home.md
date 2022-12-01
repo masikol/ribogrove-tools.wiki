@@ -58,10 +58,10 @@ Here you can find information about how to use each particular script in this re
 
 21. [calculate_entropy.py](https://github.com/masikol/ribogrove-tools/wiki/calculate_entropy)
 
+22. [check_primers_mfeprimer.py](https://github.com/masikol/ribogrove-tools/wiki/check_primers_mfeprimer)
+
 ## Exploration scripts
 
 1. [count_bases_whole_genome.py](https://github.com/masikol/ribogrove-tools/wiki/count_bases_whole_genome)
 
-2. [check_primers_mfeprimer.py](https://github.com/masikol/ribogrove-tools/wiki/check_primers_mfeprimer)
-
-3. [seq_logos/logo_making.ipynb](https://github.com/masikol/ribogrove-tools/wiki/logo_making)
+2. [seq_logos/logo_making.ipynb](https://github.com/masikol/ribogrove-tools/wiki/logo_making)
