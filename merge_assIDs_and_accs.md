@@ -3,7 +3,7 @@
 The script merges two files together:
 
 1) a TSV file, which is output of the script `assembly2gi_numbers.py` (`-s` option);
-2) a TSV file, which is output of the script `remove_unwanted_refseq_seqs.py` (`-c` option).
+2) a TSV file, which is output of the script `gis_to_accs.py` (`-c` option).
 
 The output file (`-o` option) is a TSV file of 4 columns (`ass_id`, `gi_number`, `acc`, `title`). In this file, every line corresponds to a single RefSeq record, and the line contains Assembly ID (`ass_id`), RefSeq GI number (`gi_number`), ACCESSION.VERSION (`acc`), and the title of the record (`title`).
 
@@ -34,5 +34,5 @@ python3 merge_assIDs_and_accs.py \
 python3 merge_assIDs_and_accs.py \
   -s demo_bacteria_assembly_2_GI.tsv \
   -c demo_bacteria_refseq_accs.tsv \
-  -o demo_bacteria_refseq_accs_merged.tsv
+  -o demo_bacteria_raw_refseq_accs_merged.tsv
 ```

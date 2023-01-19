@@ -14,9 +14,9 @@ Here you can find information about how to use each particular script in this re
 
 3. [gis_to_accs.py](https://github.com/masikol/ribogrove-tools/wiki/gis_to_accs)
 
-4. [remove_unwanted_refseq_seqs.py](https://github.com/masikol/ribogrove-tools/wiki/remove_unwanted_refseq_seqs)
+4. [merge_assIDs_and_accs.py](https://github.com/masikol/ribogrove-tools/wiki/merge_assIDs_and_accs)
 
-5. [merge_assIDs_and_accs.py](https://github.com/masikol/ribogrove-tools/wiki/merge_assIDs_and_accs)
+5. [remove_unwanted_refseq_seqs.py](https://github.com/masikol/ribogrove-tools/wiki/remove_unwanted_refseq_seqs)
 
 6. [download_genomes.py](https://github.com/masikol/ribogrove-tools/wiki/download_genomes)
 
@@ -36,29 +36,27 @@ Here you can find information about how to use each particular script in this re
 
 11. [assign_genome_categories.py](https://github.com/masikol/ribogrove-tools/wiki/assign_genome_categories)
 
-12. [drop_NNN.py](https://github.com/masikol/ribogrove-tools/wiki/drop_NNN)
+12. [find_NNN.py](https://github.com/masikol/ribogrove-tools/wiki/find_NNN)
 
 13. [compare_all_seqs_to_cm.py](https://github.com/masikol/ribogrove-tools/wiki/compare_all_seqs_to_cm)
 
 14. [find_aberrant_genes.py](https://github.com/masikol/ribogrove-tools/wiki/find_aberrant_genes)
 
-15. [drop_aberrant_genes.py](https://github.com/masikol/ribogrove-tools/wiki/drop_aberrant_genes)
+15. [find_repeats.py.py](https://github.com/masikol/ribogrove-tools/wiki/find_repeats)
 
-16. [find_repeats.py.py](https://github.com/masikol/ribogrove-tools/wiki/find_repeats)
-
-17. [drop_repeats.py](https://github.com/masikol/ribogrove-tools/wiki/drop_repeats)
+16. [make_final_seqs.py](https://github.com/masikol/ribogrove-tools/wiki/make_final_seqs)
 
 ### Scripts for step 5. Annotate final gene sequences and prepare additional files
 
-18. [annotate_seq_names.py](https://github.com/masikol/ribogrove-tools/wiki/annotate_seq_names)
+17. [annotate_seq_names.py](https://github.com/masikol/ribogrove-tools/wiki/annotate_seq_names)
 
-19. [count_bases.py](https://github.com/masikol/ribogrove-tools/wiki/count_bases)
+18. [count_bases.py](https://github.com/masikol/ribogrove-tools/wiki/count_bases)
 
-20. [merge_bases_categories_taxonomy.py](https://github.com/masikol/ribogrove-tools/wiki/merge_bases_categories_taxonomy)
+19. [merge_bases_categories_taxonomy.py](https://github.com/masikol/ribogrove-tools/wiki/merge_bases_categories_taxonomy)
 
-21. [calculate_entropy.py](https://github.com/masikol/ribogrove-tools/wiki/calculate_entropy)
+20. [calculate_entropy.py](https://github.com/masikol/ribogrove-tools/wiki/calculate_entropy)
 
-22. [check_primers_mfeprimer.py](https://github.com/masikol/ribogrove-tools/wiki/check_primers_mfeprimer)
+21. [check_primers_mfeprimer.py](https://github.com/masikol/ribogrove-tools/wiki/check_primers_mfeprimer)
 
 ## Exploration scripts
 

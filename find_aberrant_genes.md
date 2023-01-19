@@ -1,22 +1,26 @@
 # find_aberrant_genes.py
 
-The script does multiple things:
-
-1. It finds aberrant genes: truncated genes and genes with large deletions.
-
-2. It records all intragenomic gene variability (indels, percents of identity).
+The script finds aberrant genes: truncated genes and genes with large deletions.
 
 ## Command line arguments
 
 ### Input files:
 
-1. `-f / --fasta-seqs-file` -- an input fasta file of SSU gene sequences. This file is the output of the script `drop_NNN.py`. Mandatory.
+1. `-f / --fasta-seqs-file` -- an input fasta file of SSU gene sequences. This file is the output of the script `extract_16S.py`.
+  Mandatory.
 
-2. `-s / --genes-stats-file` -- a TSV file of per-replicon genes statistics. This file is the output of the script `drop_NNN.py`. Mandatory.
+2. `--NNN-fail-seqIDs` -- a file of seqIDs which didn’t pass NNN filter, one per line.
+  This file is the output of the script `find_NNN.py`.
+  Mandatory.
 
-3. `-t / --cmscan-tblout` -- a TSV file (`.tblout`) of comparison statistics. This file is the output of the script `compare_all_seqs_to_cm.py`. Mandatory.
+3. `-t / --cmscan-tblout` -- a TSV file (`.tblout`) of comparison statistics.
+  This file is the output of the script `compare_all_seqs_to_cm.py`.
+  Mandatory.
 
-4. `-c / --conserved-regions-fasta` -- a fasta file of 16S rDNA conserved regions from the work "[How conserved are the conserved 16S-rRNA regions?](https://peerj.com/articles/3036/)" (table 5, "NR" sequences, but flanking Ns should be removed). Optional.
+4. `-c / --conserved-regions-fasta` -- a fasta file of 16S rDNA conserved regions
+  from work “How conserved are the conserved 16S-rRNA regions?” (https://peerj.com/articles/3036/)
+  (table 5, “NR” sequences, but flanking Ns should be removed).
+  Optional.
 
 ### Output files:
 
@@ -42,7 +46,8 @@ This directory will contain the following files:
 
 ### Parameters:
 
-1. `--deletion-len-threshold` -- a threshold value for length of an deletion. If deletion has length higher than this value, gene having this deletion will be regarded as an aberrant gene. Integer number > 0. Mandatory.
+1. `--deletion-len-threshold` -- a threshold value for length of an deletion. If deletion has length higher than this value, gene having this deletion will be regarded as an aberrant gene. Integer number > 0.
+  Mandatory.
 
 
 ## Usage
@@ -50,7 +55,7 @@ This directory will contain the following files:
 ```bash
 python3 find_aberrant_genes.py \
   -f <INPUT_FASTA_FILE> \
-  -s <INPUT_TSV_STATS_FILE> \
+  --NNN-fail-seqIDs <NNN_FAIL_FILE> \
   -t <TBLOUT_FILE_AFTER_CMSCAN> \
   -c <CONSERVED_REGIONS_FASTA> \
   -o <OUTDIR> \
@@ -62,12 +67,12 @@ python3 find_aberrant_genes.py \
 
 Well, muscle is not bundled with the demo, and we will assume that the executable is in the working directory (`./`).
 
-File `conserved_regions.fasta` is bundled. It is located in directory `db_creation_and_filtering`  of this repo.
+File `conserved_regions.fasta` is bundled. It is located in directory `db_creation_and_filtering` of this repo.
 
 ```bash
 python3 find_aberrant_genes.py \
   -f gene_seqs/demo_bacteria_gene_seqs_no_NNN.fasta \
-  -s gene_seqs/demo_bacteria_gene_stats_no_NNN.tsv \
+  --NNN-fail-seqIDs aberrations_and_heterogeneity/bacteria_NNN_fail_seqIDs.txt \
   -t aberrations_and_heterogeneity/cmscan_output_table.tblout \
   -c conserved_regions.fasta \
   -o aberrations_and_heterogeneity \

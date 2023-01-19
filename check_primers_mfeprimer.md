@@ -6,7 +6,7 @@ The script takes fasta file with sequences and checks if hardcoded PCR primers c
 
 ### Input files:
 
-1. `-f / --fasta-seqs-file` -- an input fasta file of template sequences. This is the file, which is the output of th script `drop_repeats.py`. Mandatory.
+1. `-f / --fasta-seqs-file` -- an input fasta file of template sequences. This is the file, which is the output of th script `make_final_seqs.py`. Mandatory.
 
 2. `-c / --categories-file` -- the per-gene categories file. This is the file, which is the output of th script `assign_genome_categories.py`. Mandatory.
 
